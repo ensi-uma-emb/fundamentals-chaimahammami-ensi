@@ -105,3 +105,7 @@ You can check out the GitHub Explore website [at github.com/explore](https://git
 * [GitHub's Learning Lab](https://lab.github.com/)
 * [Education community forum](https://education.github.community/)
 * [GitHub community forum](https://github.community/)
+
+##My work for Lab 0
+Durant le Lab 0, j'ai acquis les compétences de base pour utiliser GitHub. J'ai notamment appris à effectuer des commits pour sauvegarder mes modifications localement, ainsi qu'à utiliser la commande push pour envoyer mon travail vers le dépôt distant.
+
